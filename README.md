@@ -2,9 +2,9 @@
  
 Compiled reports can be viewed online here:
 
-[1 - Data Cleaning & Exploratory Data Analysis](https://nbviewer.jupyter.org/github/MazenMroueh/Ames-Housing-Market-Analysis/blob/main/code/01_Cleaning_and_EDA.ipynb)<br />
-[2 - Pre-processing & Feature Engineering](https://nbviewer.jupyter.org/github/MazenMroueh/Ames-Housing-Market-Analysis/blob/main/code/02_Preprocessing_and_Feature_Engineering.ipynb)<br />
-[3 - Model Training, Tuning & Benchmarking](https://nbviewer.jupyter.org/github/MazenMroueh/Ames-Housing-Market-Analysis/blob/main/code/03_Model_Training_and_Benchmarking.ipynb)
+[1 - Data Cleaning & Exploratory Data Analysis](https://github.com/MazenMroueh/Ames-Housing-Market-Analysis/blob/main/Code/01_Cleaning_and_EDA.ipynb)<br />
+[2 - Pre-processing & Feature Engineering](https://github.com/MazenMroueh/Ames-Housing-Market-Analysis/blob/main/Code/02_Preprocessing_and_Feature_Engineering.ipynb)<br />
+[3 - Model Training, Tuning & Benchmarking](https://github.com/MazenMroueh/Ames-Housing-Market-Analysis/blob/main/Code/03_Model_Training_and_Benchmarking.ipynb)
 
 
 ## Problem Statement
